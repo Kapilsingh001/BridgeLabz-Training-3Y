@@ -1,0 +1,14 @@
+{
+  "users": [
+    {"id": 1, "name": "Aarav"}, {"id": 2, "name": "Diya"}, {"id": 3, "name": "Rohan"},
+    {"id": 4, "name": "Meera"}, {"id": 5, "name": "Kabir"}
+  ],
+  "orders": [
+    {"id": 1, "item": "Keyboard"}, {"id": 2, "item": "Mouse"}, {"id": 3, "item": "Monitor"},
+    {"id": 4, "item": "Headphones"}, {"id": 5, "item": "Webcam"}
+  ],
+  "products": [
+    {"id": 1, "name": "Keyboard"}, {"id": 2, "name": "Mouse"}, {"id": 3, "name": "Monitor"},
+    {"id": 4, "name": "Headphones"}, {"id": 5, "name": "Webcam"}
+  ]
+}

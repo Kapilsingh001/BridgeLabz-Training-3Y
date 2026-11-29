@@ -1,0 +1,9 @@
+{
+  "products": [
+    {"id": 1, "name": "Wireless Headphones", "price": 1499, "image": "https://placehold.co/120x90?text=Headphones"},
+    {"id": 2, "name": "Smart Watch", "price": 2299, "image": "https://placehold.co/120x90?text=Watch"},
+    {"id": 3, "name": "Laptop Backpack", "price": 899, "image": "https://placehold.co/120x90?text=Backpack"},
+    {"id": 4, "name": "Bluetooth Speaker", "price": 1299, "image": "https://placehold.co/120x90?text=Speaker"},
+    {"id": 5, "name": "USB-C Charger", "price": 499, "image": "https://placehold.co/120x90?text=Charger"}
+  ]
+}
