@@ -1,0 +1,46 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Kapil",
+      "section": "A",
+      "marks": 92,
+      "grade": "A+"
+    },
+    {
+      "id": 2,
+      "name": "Priya Verma",
+      "section": "B",
+      "marks": 84,
+      "grade": "A"
+    },
+    {
+      "id": 3,
+      "name": "Rohan Gupta",
+      "section": "A",
+      "marks": 71,
+      "grade": "B"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Iyer",
+      "section": "C",
+      "marks": 65,
+      "grade": "C"
+    },
+    {
+      "id": 5,
+      "name": "Arjun Nair",
+      "section": "B",
+      "marks": 53,
+      "grade": "D"
+    },
+    {
+      "id": 6,
+      "name": "Vikram Singh",
+      "section": "C",
+      "marks": 38,
+      "grade": "F"
+    }
+  ]
+}
